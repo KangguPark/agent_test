@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>오셀로 (리버시) 게임</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>오셀로 (리버시)</h1>
+        
+        <div class="game-info">
+            <div class="score-board">
+                <div class="score black-score">
+                    <div class="piece black"></div>
+                    <span id="black-score">2</span>
+                </div>
+                <div class="turn-indicator">
+                    <span id="current-turn">흑돌 차례</span>
+                </div>
+                <div class="score white-score">
+                    <div class="piece white"></div>
+                    <span id="white-score">2</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="board-container">
+            <div id="game-board" class="board">
+                <!-- 8x8 보드가 JavaScript로 생성됩니다 -->
+            </div>
+        </div>
+
+        <div class="game-controls">
+            <button id="restart-btn">새 게임</button>
+            <button id="hint-btn">힌트 보기</button>
+        </div>
+
+        <div id="game-message" class="message"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
